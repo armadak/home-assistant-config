@@ -1,0 +1,62 @@
+{
+  "title": "Perific Meter",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect Perific Meter",
+        "description": "Enter the credentials used for the Perific web app. The integration uses read-only Enegic/Perific app API endpoints.",
+        "data": {
+          "username": "Username",
+          "password": "Password",
+          "nominal_voltage": "Nominal phase voltage (V)",
+          "power_factor": "Power factor (0\u20131)"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid username or password.",
+      "cannot_connect": "Could not connect to the Perific API.",
+      "no_phase_sensor": "No active Perific phase/current sensor was found."
+    },
+    "abort": {
+      "already_configured": "This Perific phase sensor is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Perific Meter Options",
+        "description": "Adjust voltage, power factor, and optionally link external power entities for household consumption calculation.",
+        "data": {
+          "nominal_voltage": "Nominal phase voltage (V)",
+          "power_factor": "Power factor (0\u20131)",
+          "nibe_elpatron_entity": "Nibe elpatron power entity (W)",
+          "price_area": "Electricity price area",
+          "currency": "Currency"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "l1_current": { "name": "L1 current" },
+      "l2_current": { "name": "L2 current" },
+      "l3_current": { "name": "L3 current" },
+      "l1_power": { "name": "L1 power" },
+      "l2_power": { "name": "L2 power" },
+      "l3_power": { "name": "L3 power" },
+      "total_power": { "name": "Total power" },
+      "l1_energy": { "name": "L1 energy" },
+      "l2_energy": { "name": "L2 energy" },
+      "l3_energy": { "name": "L3 energy" },
+      "total_energy": { "name": "Total energy" },
+      "elpatron_power": { "name": "Elpatron power" },
+      "household_power": { "name": "Household power" },
+      "spot_price": { "name": "Spot price" },
+      "avg_spot_price": { "name": "Average spot price today" },
+      "total_cost_per_hour": { "name": "Total electricity cost" },
+      "household_cost_per_hour": { "name": "Household electricity cost" },
+      "cost_today": { "name": "Electricity cost today" }
+    }
+  }
+}

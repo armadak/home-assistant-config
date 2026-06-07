@@ -1,0 +1,48 @@
+# Secrets
+secrets.yaml
+*.key
+*.pem
+*.crt
+*.token
+
+# Databases, logs, backups
+home-assistant_v2.db*
+home-assistant.log*
+*.log
+backups/
+deps/
+tts/
+
+# Generated/runtime files
+.storage/auth*
+.storage/cloud
+.storage/onboarding
+.storage/core.restore_state
+.storage/frontend.user_data*
+.storage/mobile_app
+.storage/repairs*
+.storage/trace.saved_traces
+.storage/backup*
+
+# Sensitive registries/config entries
+.storage/core.config_entries
+.storage/core.device_registry
+.storage/core.entity_registry
+.storage/core.area_registry
+.storage/person
+
+# Downloaded package managers
+www/community/
+
+# Optional: ignore all downloaded custom integrations, then explicitly allow ours later
+custom_components/*/
+!custom_components/perific_meter/
+
+.cache/
+.ha_run.lock
+
+# For the first safe commit, ignore all UI/runtime storage.
+.storage/
+
+__pycache__/
+*.pyc

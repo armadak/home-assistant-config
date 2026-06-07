@@ -1,0 +1,11 @@
+{
+  "domain": "perific_meter",
+  "name": "Perific Meter",
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://perific.com/",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "requirements": [],
+  "version": "0.4.1"
+}
